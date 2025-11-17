@@ -1,0 +1,244 @@
+<html lang="en">
+<head>
+    <title>Vinland Saga – Starter Guide</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+            line-height: 1.5; }
+        body.dark {
+            background-color: #111;
+            color: #f0f0f0;}
+        header {
+            background-color: #1c3557;
+            color: white;
+            padding: 12px 16px;}
+        header h1{
+            margin: 0;
+            font-size: 1.4rem;}
+        nav {
+            margin-top: 6px; }
+        nav a {
+            color: #ffd46b;
+            text-decoration: none;
+            margin-right: 10px;
+            font-size: 0.95rem;}
+        nav a:hover {
+            text-decoration: underline; }
+        .container {
+            max-width: 960px;
+            margin: 16px auto;
+            padding: 0 12px 32px; }
+        .intro {
+            background-color: #ffffff;
+            padding: 16px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            margin-bottom: 16px;}
+        .intro img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 8px;
+            display: block;
+            margin: 8px auto;}
+        .buttons-row {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;}
+        button {
+            padding: 8px 14px;
+            border-radius: 6px;
+            border: 1px solid #1c3557;
+            background-color: #1c3557;
+            color: white;
+            cursor: pointer;
+            font-size: 0.95rem;}
+        button:hover {
+            opacity: 0.9; }
+        body.dark button {
+            border-color: #ffd46b;
+            background-color: #ffd46b;
+            color: #111;}
+        .summary {
+            margin-top: 10px;
+            padding: 10px;
+            border-left: 4px solid #1c3557;
+            background-color: #f8f8f8;}
+        body.dark .summary {
+            background-color: #222;
+            border-color: #ffd46b; }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;}
+        .card {
+            flex: 1 1 220px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 12px;
+            box-shadow: 0 2px 4px rgb(0,0,1);}
+        body.dark .card {background-color: #181818;}
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            font-size: 1.05rem;}
+        .role {
+            display: inline-block;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            background-color: #1c3557;
+            color: white;
+            margin-bottom: 6px;}
+        body.dark .role {
+            background-color: #ffd46b;
+            color: #111;}
+        .feedback.box {
+            margin-top: 16px;
+            padding: 10px;
+            background-color: #ffffff;
+            border-radius: 8px;}
+        body.dark .feedback.box {
+            background-color: #181818;}
+        select {
+            padding: 6px;
+            border-radius: 4px;}
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #666;
+            padding: 12px;
+            margin-top: 10px;}
+
+       
+        @media (max-width: 600px) {/* just to make it responsive*/
+            header h1 {
+                font-size: 1.15rem; }
+            .cards {
+                flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Vinland Saga</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Mini Quiz</a>
+    </nav>
+</header>
+
+<div class="container">
+    <section class="intro">
+        <h2>What Is Vinland Saga?</h2>
+        <p>
+            Vinland Saga is a historical anime and manga series about Vikings, revenge, war, and the search for a peaceful land
+            called “Vinland”. It follows Thorfinn, a boy who grew up on the battlefield and slowly learned that
+            strength is not only about killing.
+        </p>
+        <img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Vinland_Saga_Box_Vol_1_cover.jpg" alt="Vinland Saga 1 official poster">
+
+        <div class="buttons-row">
+            <button id="summaryBtn">summary</button>
+            <button id="themeBtn">dark mode/ light mode</button>
+        </div>
+        <div id="summaryBox" class="summary" style="display: none;">
+            Vinland Saga has real history (like King Canute and Viking raids) mixed with fiction. The story moves from revenge to ideas about freedom, guilt, and building a better world. It starts in Iceland and travels through England before the dream of Vinland comes again.
+        </div>
+    </section>
+    <section>
+        <h2>Main Characters</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="role">Protagonist</span>
+                <h3>Thorfinn</h3>
+                <p>Thorfinn starts as a revenge-driven child soldier. He wants to kill Askeladd to avenge his father's death, Thors. Later, he questions himself and tries to live without violence. But mainly because canute killed askeladd before thorfinn did.(spoiler: askeladd died by his own will for the benefit of the wales.)</p>
+                <ul>
+                    <li>From: Iceland
+                    <li>Goal: Revenge led Freedom
+                    <li>Skill: skilled fighter
+                </ul>
+            </article>
+            <article class="card">
+                <span class="role">Leader</span>
+                <h3>Askeladd</h3>
+<!--BTW, I call him Metasploit guy. What a violated hairline!-->
+                <p></p>Askeladd is a clever and manipulative Viking leader. He uses Thorfinn’s hate to keep him close. He hides his own past and plans, playing both sides when needed. </p>
+                <ul>
+                    <li>Smart 
+                    <li>unpredictable
+                    <li>Complicated morals(the best villian in my view)<
+                </ul>
+            </article>
+            <article class="card">
+                <span class="role">Prince</span>
+                <h3>Canute</h3>
+                <p>Prince Canute starts as a quiet kid, but later he becomes confident and harsh after big events on the battlefield. His ideas about a “perfect” kingdom created conflicts.
+                </p>
+                <ul>
+                    <li>From: Denmark
+                    <li>Becomes: King>
+                    <li>Struggle: Faith and power
+                </ul>
+            </article>
+        </div>
+    </section>
+    <section class="feedback box">
+        <h2>Your Vinland Saga Mood</h2>
+        <label for="feedback">How does the show make you feel?</label>
+        <br>
+        <select id="feedback">
+            <option value="">Choose one...</option>
+            <option value="hyped">the fights are crazy</option>
+            <option value="sad">too many tragic moments</option>
+            <option value="thoughtful">the ideas about peace hit hard</option>
+            <option value="mixed">All of the above, no cap!</option>
+        </select>
+
+        <p id="feedbackResult" style="margin-top: 8px;">
+            Your mood: <span id="feedbackText">none</span>.</p>
+    </section>
+</div>
+
+<footer>
+    Simple Vinland Saga fan site – Home page
+</footer>
+
+<script>
+    function summary() {
+        var box = document.getElementById("summaryBox");
+        if (box.style.display === "none" || box.style.display === "") {
+            box.style.display = "block";
+        } else {
+            box.style.display = "none";}
+    }
+    function changeTheme() {
+        var body = document.body;
+        body.classList.toggle("dark");}
+    function updateMood() {
+        var select = document.getElementById("feedback");
+        var moodText = document.getElementById("feedbackText");
+        var value = select.value;
+        if (value === "hyped") {
+            moodText.textContent = "you are hyped for the battles";
+        } else if (value === "sad") {
+            moodText.textContent = "you are emotionally damaged by this show, me too";
+        } else if (value === "thoughtful") {
+            moodText.textContent = "you are thinking about what real peace is, (BTW real peace can exist in oneself only(rarely))";
+        } else if (value === "mixed") {
+            moodText.textContent = "you feel everything at once like Thorfinn";
+        } else {
+            moodText.textContent = "none chosen yet";
+        }
+    }
+    document.getElementById("summaryBtn").addEventListener("click", summary);
+    document.getElementById("themeBtn").addEventListener("click", changeTheme);
+    document.getElementById("feedback").addEventListener("change", updateMood);
+</script>
+</body>
+</html>
